@@ -1,9 +1,9 @@
 # CSS Lab — Flexbox, Grid & Animation Challenge
 
-A responsive red-and-white themed mini-showcase built for **WeIntern Web Development Internship — Task 3**. It uses a bold editorial palette with crimson accents, warm white surfaces, and charcoal contrast while demonstrating practical CSS layout and motion techniques in three focused sections.
+A responsive red-and-white themed mini-showcase built for WeIntern Web Development Internship Week 1's Task 3. It uses a bold editorial palette with crimson accents, warm white surfaces, and charcoal contrast while demonstrating practical CSS layout and motion techniques in three focused sections.
 
 ## Live Demo
-Add your GitHub Pages URL here after deployment.
+https://ajitesh16.github.io/weintern_css_challenge/
 
 ## Exercises covered
 
@@ -51,12 +51,6 @@ weintern-task3-css-challenge/
 3. Open `index.html` using Live Server or a browser.
 4. Resize the browser to test desktop and mobile layouts.
 
-## Screenshots for submission
-Save these screenshots in the `screenshots/` folder:
-- `flexbox-desktop.png` — three cards in a horizontal row.
-- `flexbox-mobile.png` — cards stacked vertically.
-- `grid-layout.png` — all six grid tiles.
-- `animation-demo.png` — card or button hover state.
 
 ## GitHub Pages deployment
 1. Create a separate repository, for example `weintern_task3_css_challenge`.

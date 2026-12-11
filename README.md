@@ -86,7 +86,7 @@ Alternatively, open the project in Visual Studio Code and use the Live Server ex
 
 ## 🌐 Live Project
 
-[View CSS Lab – Crimson Edition](https://ajitesh16.github.io/weintern_css_challenge/)
+[View CSS Lab](https://ajitesh16.github.io/weintern_css_challenge/)
 
 ## 📸 Screenshots
 

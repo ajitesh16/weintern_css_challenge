@@ -1,64 +1,111 @@
-# CSS Lab — Flexbox, Grid & Animation Challenge
+# CSS Lab
 
-A responsive red-and-white themed mini-showcase built for WeIntern Web Development Internship Week 1's Task 3. It uses a bold editorial palette with crimson accents, warm white surfaces, and charcoal contrast while demonstrating practical CSS layout and motion techniques in three focused sections.
+A responsive CSS challenge project demonstrating modern CSS layout techniques, including Flexbox, CSS Grid, transitions, transforms, and keyframe animations built for WeIntern Week 1's Task 3 - CSS Challenge assignment.
 
-## Live Demo
-https://ajitesh16.github.io/weintern_css_challenge/
+## 🎯 Objective
 
-## Exercises covered
+The objective of this project is to demonstrate practical knowledge of CSS through the implementation of responsive Flexbox layouts, CSS Grid structures, and interactive animations.
 
-### 1. Flexbox layout
-- Three feature cards in one horizontal row on desktop.
-- Cards stack vertically below the mobile breakpoint.
-- Uses `display: flex`, `justify-content`, `align-items`, `gap`, and `flex: 1`.
-- Includes subtle hover lift and shadow feedback.
+The project focuses on creating visually appealing layouts while maintaining responsiveness, usability, and accessibility across different screen sizes.
 
-### 2. CSS Grid layout
-- Six dashboard/gallery tiles.
-- Uses `grid-template-columns: repeat()` and responsive grid sizing.
-- Demonstrates column and row spanning on the feature tile.
-- Rearranges into a two-column layout on mobile.
+## 🛠️ Tech Stack
 
-### 3. Animation
-- Hover transitions using `transition` and `transform`.
-- Button interaction feedback.
-- CSS keyframe pulse indicator.
-- Scroll reveal using `IntersectionObserver`.
-- Respects `prefers-reduced-motion`.
+- **HTML5** – Semantic page structure
+- **CSS3** – Flexbox, Grid, transitions, transforms, keyframes, and responsive styling
+- **JavaScript** – Interactive functionality
+- **Git & GitHub** – Version control and project hosting
+- **GitHub Pages** – Website deployment
 
-## Tech stack
-- HTML5
-- CSS3 (Flexbox, Grid, transitions, transforms, keyframes, media queries)
-- Vanilla JavaScript
+## ✨ Features Implemented
 
-## Folder structure
+### 1. Flexbox Layout
+
+- Three responsive cards arranged in a row on desktop screens.
+- Cards stack vertically on smaller screens.
+- Uses `justify-content`, `align-items`, and `gap`.
+- Flexible card widths.
+- Hover effects and smooth transitions.
+
+### 2. CSS Grid Layout
+
+- Gallery containing at least six grid items.
+- Responsive grid using the `repeat()` function.
+- Flexible grid sizing using CSS Grid properties.
+- Responsive alignment and spacing.
+
+### 3. CSS Animations and Transitions
+
+- Smooth hover transitions.
+- CSS transforms for interactive effects.
+- Keyframe-based animations.
+- Subtle visual feedback and motion effects.
+- Reduced-motion support through `prefers-reduced-motion`.
+
+### 4. Responsive Design
+
+- Desktop, tablet, and mobile-friendly layouts.
+- Responsive Flexbox and Grid arrangements.
+- Consistent red-and-white visual theme.
+
+## 📁 Project Structure
+
 ```text
-weintern-task3-css-challenge/
+weintern_css_challenge/
+│
 ├── index.html
+│
 ├── css/
 │   └── style.css
+│
 ├── js/
 │   └── script.js
+│
 ├── screenshots/
-│   └── README.txt
+│
 ├── README.md
 └── .gitignore
 ```
 
-## Run locally
-1. Download or clone this repository.
-2. Open the folder in VS Code.
-3. Open `index.html` using Live Server or a browser.
-4. Resize the browser to test desktop and mobile layouts.
+## 🚀 Setup and Run Instructions
 
+1. Clone the repository:
 
-## GitHub Pages deployment
-1. Create a separate repository, for example `weintern_task3_css_challenge`.
-2. Upload the **contents** of this folder (not the ZIP) to the repository root.
-3. Confirm `index.html` is at the repository root.
-4. Go to **Settings → Pages**.
-5. Select **Deploy from a branch**, choose `main` and `/(root)`, then save.
-6. Add the published URL to the Live Demo section above.
+   ```bash
+   git clone https://github.com/ajitesh16/weintern_css_challenge.git
+   ```
 
+2. Navigate to the project directory:
+
+   ```bash
+   cd weintern_css_challenge
+   ```
+
+3. Open `index.html` in your web browser.
+
+Alternatively, open the project in Visual Studio Code and use the Live Server extension.
+
+## 🌐 Live Project
+
+[View CSS Lab – Crimson Edition](https://ajitesh16.github.io/weintern_css_challenge/)
+
+## 📸 Screenshots
+
+The following screenshots will be available in the `screenshots/` directory.
+
+| Screenshot |
+|---|
+| `csslab-homepage.png` | 
+| `flexbox-layout-desktop-view.png` | 
+| `flexbox-layout-mobile-view-1.png` |
+| `flexbox-layout-mobile-view-2.png` |
+| `grid-layout.png` |
+| `animation-demo.png` |
+
+## 👨‍💻 Author
+
+**Ajitesh Jain**
+
+- GitHub: [@ajitesh16](https://github.com/ajitesh16)
 ---
-Created as a practical CSS challenge submission.
+
+*Developed as part of the WeIntern Web Development Internship – Week 1 Assignment.*

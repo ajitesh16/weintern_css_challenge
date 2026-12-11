@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CSS Lab: practical Flexbox, Grid and animation exercises.">
+  <meta name="theme-color" content="#101827">
+  <title>CSS Lab — Flexbox, Grid & Motion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-mark">C</span><span>CSS<span class="brand-light">LAB</span></span></a>
+      <div class="nav-links">
+        <a href="#flexbox">Flexbox</a>
+        <a href="#grid">Grid</a>
+        <a href="#motion">Animation</a>
+        <a class="nav-cta" href="#flexbox">Explore challenges <span>↘</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> FRONT-END PRACTICE / TASK 03</p>
+          <h1>Layout with logic.<br><em>Motion with meaning.</em></h1>
+          <p class="hero-description">Three focused CSS exercises. One responsive playground to explore the power of Flexbox, Grid and thoughtful animation.</p>
+          <a class="button button-primary" href="#flexbox">Explore the lab <span>↘</span></a>
+        </div>
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="visual-grid"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="visual-label label-one">01 / FLEX</div>
+          <div class="visual-label label-two">02 / GRID</div>
+          <div class="visual-label label-three">03 / MOTION</div>
+          <div class="visual-orbit"></div>
+          <div class="visual-core">CSS<span>✳</span></div>
+        </div>
+      </div>
+      <div class="container hero-foot"><span>THREE EXERCISES</span><span class="foot-line"></span><span>BUILT WITH CSS</span></div>
+    </section>
+
+    <section class="challenge-section flex-section" id="flexbox">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">CHALLENGE 01 / LAYOUT</p><h2>Flexbox, in<br><em>good company.</em></h2></div>
+          <p class="section-intro">A flexible row of feature cards that shares space evenly on larger screens and stacks naturally on smaller devices.</p>
+        </div>
+        <div class="flex-cards">
+          <article class="feature-card reveal"><div class="card-icon icon-lime">✳</div><span class="card-index">01</span><h3>Clear structure</h3><p>Flexbox keeps content aligned, balanced and easy to scan across different screen sizes.</p><div class="card-bottom"><span>ALIGN WITH INTENT</span><b>↗</b></div></article>
+          <article class="feature-card feature-card-dark reveal"><div class="card-icon icon-dark">⌘</div><span class="card-index">02</span><h3>Flexible by nature</h3><p>Cards share available space with flexible widths, consistent gaps and comfortable padding.</p><div class="card-bottom"><span>ADAPT WITH EASE</span><b>↗</b></div></article>
+          <article class="feature-card reveal"><div class="card-icon icon-lime">↗</div><span class="card-index">03</span><h3>Responsive flow</h3><p>The layout changes direction on mobile while keeping spacing and hierarchy intact.</p><div class="card-bottom"><span>DESIGN FOR EVERY SIZE</span><b>↗</b></div></article>
+        </div>
+        <div class="code-caption"><span class="code-dot"></span> FLEX CONTAINER · DISPLAY FLEX · GAP · FLEX: 1</div>
+      </div>
+    </section>
+
+    <section class="challenge-section grid-section" id="grid">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">CHALLENGE 02 / STRUCTURE</p><h2>Grid makes<br><em>room for ideas.</em></h2></div>
+          <p class="section-intro">A six-tile dashboard-style composition. CSS Grid controls both dimensions and rearranges the tiles as the viewport gets smaller.</p>
+        </div>
+        <div class="grid-gallery">
+          <article class="grid-tile tile-feature reveal"><span class="tile-kicker">GRID / 01</span><div class="tile-feature-art"><div class="tile-ring"></div><div class="tile-letter">G</div></div><div class="tile-footer"><h3>Think in two dimensions.</h3><span>01</span></div></article>
+          <article class="grid-tile tile-lime reveal"><span class="tile-kicker">GRID / 02</span><div class="tile-number">06</div><p>Items. One system.<br>Many possibilities.</p><span class="tile-arrow">↗</span></article>
+          <article class="grid-tile tile-blue reveal"><span class="tile-kicker">GRID / 03</span><div class="tile-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><h3>Balanced rhythm</h3></article>
+          <article class="grid-tile tile-paper reveal"><span class="tile-kicker">GRID / 04</span><div class="tile-cross">✳</div><h3>Consistent spacing.</h3></article>
+          <article class="grid-tile tile-dark reveal"><span class="tile-kicker">GRID / 05</span><div class="tile-orbit"></div><h3>Responsive by design.</h3></article>
+          <article class="grid-tile tile-orange reveal"><span class="tile-kicker">GRID / 06</span><div class="tile-squares"><i></i><i></i><i></i><i></i></div><h3>Every tile has a place.</h3></article>
+        </div>
+        <div class="code-caption"><span class="code-dot"></span> GRID CONTAINER · REPEAT() · MINMAX() · GAP</div>
+      </div>
+    </section>
+
+    <section class="challenge-section motion-section" id="motion">
+      <div class="container motion-layout">
+        <div class="motion-copy reveal">
+          <p class="eyebrow">CHALLENGE 03 / INTERACTION</p>
+          <h2>A little<br><em>motion goes far.</em></h2>
+          <p class="section-intro">Small details make an interface feel alive. Hover over the examples to see transitions and transforms in action.</p>
+          <div class="motion-checks"><span><b>01</b> Smooth transitions</span><span><b>02</b> Subtle transforms</span><span><b>03</b> Reduced-motion support</span></div>
+        </div>
+        <div class="motion-demo reveal">
+          <div class="demo-top"><span>INTERACTION PLAYGROUND</span><span>HOVER / CLICK</span></div>
+          <div class="demo-card"><div class="demo-spark">✳</div><span class="demo-tag">MICRO-INTERACTION</span><h3>Move with purpose.</h3><p>Hover this card to see a gentle lift and shadow transition.</p><button class="button button-primary demo-button" id="demo-button" type="button">Try the button <span>↗</span></button><p class="demo-feedback" id="demo-feedback" aria-live="polite">Ready when you are.</p></div>
+          <div class="demo-bottom"><span class="pulse-dot"></span> INTERACTION READY <span>CSS TRANSITION + TRANSFORM</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-section"><div class="container closing-inner"><p class="eyebrow">END OF EXERCISES</p><h2>Build. Test. <em>Refine.</em></h2><p>Good CSS is not just about making things look right. It's about making them work beautifully everywhere.</p><a class="button button-light" href="#home">Back to top <span>↑</span></a></div></section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">C</span><span>CSS<span class="brand-light">LAB</span></span></a><span>WeIntern · Web Development Internship · Task 3</span><span>HTML · CSS · JAVASCRIPT</span></div></footer>
+</body>
+</html>
